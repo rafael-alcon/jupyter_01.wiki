@@ -1,1 +1,1 @@
-https://github.com/jupyter/jupyter.wiki.git
+https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks
